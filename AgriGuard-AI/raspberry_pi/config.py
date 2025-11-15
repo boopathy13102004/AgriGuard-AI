@@ -1,0 +1,11 @@
+# Twilio Credentials
+TWILIO_SID = "your_twilio_sid"
+TWILIO_AUTH = "your_twilio_auth_token"
+TWILIO_PHONE = "+1234567890"
+FARMER_PHONE = "+919876543210"
+
+# GPIO Pins
+ULTRASONIC_TRIG = 23
+ULTRASONIC_ECHO = 24
+BUZZER_PIN = 18
+LED_PIN = 17

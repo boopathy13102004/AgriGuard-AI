@@ -1,0 +1,15 @@
+opencv-python
+torch
+ultralytics
+gpiozero
+twilio
+numpy
+torch
+torchvision
+opencv-python
+pandas
+ultralytics
+twilio
+gpiozero
+RPi.GPIO
+numpy
